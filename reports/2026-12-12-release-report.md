@@ -1,5 +1,5 @@
 # Kubernetes Ecosystem — Weekly Releases by Vendor
-**Report Period:** Last 7 days (generated December 12, 2026 at 01:00 UTC)
+**Report Period:** Last 7 days (generated December 12, 2026 at 23:32 UTC)
 
 ## Weekly Release Summary by Vendor
 
