@@ -1,5 +1,5 @@
 # Kubernetes Ecosystem — Weekly Releases by Vendor
-**Report Period:** Last 7 days (generated December 16, 2026 at 03:21 UTC)
+**Report Period:** Last 7 days (generated December 16, 2026 at 18:33 UTC)
 
 ## Weekly Release Summary by Vendor
 
@@ -9,8 +9,8 @@
 
 | Vendor | Releases This Week | Breaking Changes | Status |
 |--------|-------------------|-----------------|--------|
-| Kubernetes (Upstream) | 1 | 0 | OK |
-| Amazon EKS | 6 | 4 (Sensor: 3) | **Action needed** |
+| Kubernetes (Upstream) | 2 | 0 | OK |
+| Amazon EKS | 5 | 4 (Sensor: 3) | **Action needed** |
 | Azure AKS | 0 | 0 | No updates |
 | Google GKE | 3 | 3 (Sensor: 2) | **Action needed** |
 | Red Hat OpenShift | 0 | 0 | No updates |
@@ -21,11 +21,12 @@
 
 **No breaking changes in this period.**
 
-### Releases (1)
+### Releases (2)
 
 | Version | Release Date | Title | Link |
 |---------|-------------|-------|------|
 | v1.38.0-rc.1 | 2026-12-10 | — | [View](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.1) |
+| v1.38.0 | 2026-12-16 | — | [View](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0) |
 
 ---
 
@@ -68,12 +69,11 @@
 - **Details:** [View full release notes](https://aws.amazon.com/about-aws/whats-new/2026/12/eks-auto-mode-custom-coredns/)
 - **What to watch for:** CoreDNS
 
-### Releases (2)
+### Releases (1)
 
 | Version | Release Date | Title | Link |
 |---------|-------------|-------|------|
 |  | Mon, 14 De | Amazon EKS now publishes cluster lifecycle events to Amazon EventBridge | [View](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/) |
-|  | Wed, 09 De | Amazon EKS Cluster Insights now provides CA rotation worker node status | [View](https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/) |
 
 ---
 
